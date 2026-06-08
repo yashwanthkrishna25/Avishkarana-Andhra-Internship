@@ -1,0 +1,167 @@
+/* ==========================================================================
+   Day 3: CineMatch Global Theme & Variables
+   ========================================================================== */
+:root {
+    --bg-color: #0f1115;       /* Deep cinematic dark background */
+    --card-bg: #1a1d24;        /* Slightly lighter dark grey for content blocks */
+    --accent-color: #ff385c;   /* Vibrant neon pink/red for action elements */
+    --text-primary: #ffffff;   /* Pure white for prominent headings */
+    --text-secondary: #a0a5b5; /* Muted silver for body text and labels */
+    --border-radius: 12px;     /* Smooth, rounded modern corners */
+}
+
+/* Reset baseline styling for consistency */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* ==========================================================================
+   Header & Structure Elements
+   ========================================================================== */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px 0;
+}
+
+header h1 {
+    color: var(--text-primary);
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: var(--accent-color);
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto; /* Centers our entire layout on the screen */
+}
+
+/* Styled dividing lines */
+hr {
+    border: 0;
+    height: 1px;
+    background: #2a2e3d;
+    margin: 30px 0;
+}
+
+/* ==========================================================================
+   Section Blocks (Profile, Movie, and Booking Info)
+   ========================================================================== */
+section {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); /* Adds depth */
+}
+
+section h2 {
+    color: var(--text-primary);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--accent-color);
+    padding-left: 10px;
+}
+
+/* Unique styles for the featured movie presentation */
+#featured-movie {
+    text-align: center;
+}
+
+#featured-movie img {
+    width: 100%;
+    max-width: 260px;
+    border-radius: var(--border-radius);
+    margin: 15px 0;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+/* Subtle interactive hover effect for the movie poster */
+#featured-movie img:hover {
+    transform: scale(1.03);
+}
+
+#featured-movie h3 {
+    color: var(--text-primary);
+    font-size: 1.3rem;
+    margin: 10px 0 5px 0;
+}
+
+/* ==========================================================================
+   Interactive Forms & Buttons
+   ========================================================================== */
+form {
+    display: flex;
+    flex-direction: column; /* Stacks form components cleanly */
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+select, input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--bg-color);
+    border: 1px solid #2a2e3d;
+    color: var(--text-primary);
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+    margin-bottom: 20px;
+}
+
+/* Highlight the fields when a user clicks into them */
+select:focus, input[type="number"]:focus {
+    border-color: var(--accent-color);
+}
+
+button {
+    background-color: var(--accent-color);
+    color: var(--text-primary);
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #e02648; /* Slightly darker shade on hover */
+}
+
+button:active {
+    transform: scale(0.98); /* Snappy click animation feel */
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+footer {
+    text-align: center;
+    margin-top: 5px;
+    padding: 20px;
+    font-size: 0.85rem;
+    color: #535866;
+}

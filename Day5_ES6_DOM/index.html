@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Netflix Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">🎬 CineMatch</div>
+        <div class="user-profile-badge">
+            <span class="avatar">👤</span> Premium User
+        </div>
+    </nav>
+
+    <header class="hero-banner">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="trending-tag">🔥 #1 IN SHOWS TODAY</span>
+            <h1 class="hero-title">Interstellar</h1>
+            <p class="hero-synopsis">
+                A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival in this spectacular sci-fi epic.
+            </p>
+            <div class="hero-buttons">
+                <a href="#booking-section" class="btn btn-play">🎟️ Book Tickets</a>
+                <button class="btn btn-info">ℹ️ More Info</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-container">
+        
+        <section class="movie-row-section">
+            <h2 class="row-heading">Trending Now</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&auto=format&fit=crop&q=60" alt="Sci-Fi Movie">
+                    <div class="card-hover-info">
+                        <h4>Cosmos Bound</h4>
+                        <p>98% Match · Sci-Fi</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&auto=format&fit=crop&q=60" alt="Action Movie">
+                    <div class="card-hover-info">
+                        <h4>The Chase</h4>
+                        <p>95% Match · Action</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400&auto=format&fit=crop&q=60" alt="Fantasy Movie">
+                    <div class="card-hover-info">
+                        <h4>Kingdom Rise</h4>
+                        <p>92% Match · Fantasy</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1478720143033-6a972678aa30?w=400&auto=format&fit=crop&q=60" alt="Thriller Movie">
+                    <div class="card-hover-info">
+                        <h4>Midnight Out</h4>
+                        <p>89% Match · Thriller</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking-section" class="booking-dashboard">
+            <div class="booking-card">
+                <h2>Configure Tickets for <span class="highlight">Interstellar</span></h2>
+                <form id="ticket-form">
+                    <div class="input-group">
+                        <label for="showtime">Select Showtime</label>
+                        <select id="showtime">
+                            <option value="03:00 PM">03:00 PM (Standard)</option>
+                            <option value="07:00 PM">07:00 PM (IMAX 3D)</option>
+                            <option value="10:30 PM">10:30 PM (Dolby Cinema)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="ticket-quantity">Seats to Reserve</label>
+                        <input type="number" id="ticket-quantity" min="1" max="10" value="1">
+                    </div>
+
+                    <button type="button" id="book-btn" class="btn-submit">Instantly Reserve</button>
+                    
+                    <div id="receipt-display"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="app-footer">
+        <p>© 2026 CineMatch Global Streaming Interface. Built Day 1 to Day 6.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

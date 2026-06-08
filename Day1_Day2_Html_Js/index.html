@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Smart Movie Booking</title>
+    <!-- We link style.css here, but it will be styled on Day 3 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Navigation Header -->
+    <header>
+        <h1>🎬 CineMatch</h1>
+        <p>Your ultimate destination for movie booking</p>
+    </header>
+
+    <main>
+        <!-- Section 1: User Profile Context (Fulfilling the personal page task) -->
+        <section id="user-profile">
+            <h2>Welcome Back, Explorer</h2>
+            <p><strong>User Profile:</strong> Active Member | Premium Tier</p>
+        </section>
+
+        <hr>
+
+        <!-- Section 2: Featured Movie Information -->
+        <section id="featured-movie">
+            <h2>Now Showing</h2>
+            <!-- Placeholder Movie Poster Image -->
+            <img src="https://via.placeholder.com/300x450?text=Interstellar+Poster" alt="Interstellar Movie Poster">
+            
+            <h3>Interstellar (2014)</h3>
+            <p><strong>Genre:</strong> Sci-Fi / Adventure / Drama</p>
+            <p><strong>Synopsis:</strong> A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.</p>
+        </section>
+
+        <hr>
+
+        <!-- Section 3: Booking Form Structure -->
+        <section id="booking-container">
+            <h2>Book Your Tickets</h2>
+            <form id="ticket-form">
+                <!-- Select Show Timing -->
+                <label for="showtime">Choose a Show Timing:</label>
+                <select id="showtime" name="showtime">
+                    <option value="matinee">02:30 PM</option>
+                    <option value="evening">06:00 PM</option>
+                    <option value="night">09:30 PM</option>
+                </select>
+                <br><br>
+
+                <!-- Input Field for Ticket Quantity -->
+                <label for="ticket-quantity">Number of Tickets:</label>
+                <input type="number" id="ticket-quantity" name="ticket-quantity" min="1" max="10" value="1">
+                <br><br>
+
+                <!-- This button will be brought to life using JS on Day 4/5 -->
+                <button type="button" id="book-btn">Calculate Total Cost</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer>
+        <p>&copy; 2026 CineMatch Platform. Built step-by-step.</p>
+    </footer>
+
+    Day-2 Task: We will add JavaScript functionality to the "Calculate Total Cost" button in the next steps. For now, we just link the script file here.
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+# 1. Initialize an empty local Git repository in this folder
+git init
+
+# 2. Check the status to see your uncommitted index.html, style.css, and script.js files
+git status
+
+# 3. Stage all your files so they are ready to be locked into a snapshot
+git add .
+
+# 4. Create your very first official code snapshot (Commit)
+git commit -m "Initial commit: Completed Netflix-style layout up to Day 6"
